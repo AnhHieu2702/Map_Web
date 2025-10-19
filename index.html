@@ -691,7 +691,7 @@
                 console.log("✅ Sheet19 (Không đảm bảo CL):", poorQualityData.length, "records");
 
                 // Load GeoJSON
-                const res = await fetch('factories.geojson');
+                const res = await fetch('./factories.geojson');
                 const geoData = await res.json();
                 console.log(`✅ Loaded factories.geojson:`, geoData.features?.length || 0, "features");
 
